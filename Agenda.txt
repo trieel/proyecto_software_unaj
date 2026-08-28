@@ -1,3 +1,5 @@
+Messi = 42424242
+Catriel = 12121332
 Juan = 4251
 lucas = 987654321
 Carlos = 1234567892
